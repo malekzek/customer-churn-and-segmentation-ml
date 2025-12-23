@@ -1,7 +1,6 @@
 # Customer Churn Prediction and Segmentation
 
 **Author:** Malek Zaknoun  
-**Student ID:** 32230818  
 
 ## Project Overview
 This project presents an end-to-end machine learning pipeline for predicting customer churn and segmenting customers in the telecommunications domain.
