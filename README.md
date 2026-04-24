@@ -40,6 +40,22 @@ Recall was emphasized due to the business cost of missing churners.
   - Loyal Low-Cost Customers
   - High-Value Premium Customers
 
+## Key Figures
+### 1) Churn Distribution
+![Churn Distribution](ml%20project/figures/churn_distribution.png)
+
+### 2) Model Accuracy Comparison
+![Accuracy Comparison](ml%20project/figures/accuracy_comparison.png)
+
+### 3) Model Recall Comparison
+![Recall Comparison](ml%20project/figures/recall_comparison.png)
+
+### 4) Best Model Confusion Matrix (Random Forest)
+![Random Forest Confusion Matrix](ml%20project/figures/confusion_matrix_rf.png)
+
+### 5) Customer Segmentation (K-Means)
+![K-Means Clustering](ml%20project/figures/k-means.png)
+
 ## Files
 - `notebook.ipynb` – main analysis
 - `figures/` – all visualizations
